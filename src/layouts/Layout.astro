@@ -1,7 +1,7 @@
 ---
 import "../styles/global.css";
 import Logo from "../components/Logo.astro";
-import { SUPPORT_EMAIL } from "../config";
+import Mail from "../components/Mail.astro";
 import { dict, langs, pageUrl, type Lang, type PagePath } from "../i18n";
 
 interface Props {
@@ -53,7 +53,7 @@ const homeUrl = pageUrl(lang, "");
           <span class="brand"><Logo size={18} /><span>Incadent</span></span>
           <span class="copy">© 2026</span>
           <a href={pageUrl(lang, "privacy/")}>{t.footer.privacy}</a>
-          <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>
+          <Mail />
         </div>
         <div class="srd">{t.footer.srd}</div>
       </div>
@@ -64,5 +64,10 @@ const homeUrl = pageUrl(lang, "");
 <script>
   import { redirectToPreferred, rememberChoice } from "../scripts/lang";
   rememberChoice();
+  document.querySelectorAll<HTMLAnchorElement>("a[data-mail]").forEach((a) => {
+    const mail = [...(a.dataset.mail ?? "")].reverse().join("");
+    a.href = `mailto:${mail}`;
+    a.textContent = mail;
+  });
   if (document.body.hasAttribute("data-home")) redirectToPreferred(document.documentElement.lang);
 </script>

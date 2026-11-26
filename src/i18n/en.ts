@@ -112,8 +112,8 @@ export const en: Dict = {
   "privacy": {
     "eyebrow": "DOCUMENT",
     "title": "Privacy Policy",
-    "date": "Effective November 12, 2026 · Incadent for Android",
-    "summary": "In short: Incadent needs no account and never sends your notes to our servers — we don’t have any. Everything you enter stays on your phone.",
+    "date": "Effective November 26, 2026 · Incadent for Android",
+    "summary": "In short: Incadent needs no account and never sends your notes to our servers — we don’t have any. Everything you enter stays on your phone. The only thing that leaves the app is anonymous usage statistics and crash reports (Google Firebase).",
     "sections": [
       {
         "h": "1. Who we are",
@@ -121,8 +121,8 @@ export const en: Dict = {
           "Incadent is a journal for tabletop RPG players. This policy explains how the app handles information. Questions? Write to us."
         ],
         "link": {
-          "t": "incadent.help@gmail.com",
-          "href": "mailto:incadent.help@gmail.com"
+          "t": "",
+          "href": "mailto:"
         }
       },
       {
@@ -134,13 +134,15 @@ export const en: Dict = {
       {
         "h": "3. Permissions",
         "p": [
-          "Photos and files are accessed only when you pick a portrait, a cover or a campaign file to import. You can revoke access in Android settings at any time; everything else keeps working."
+          "Photos and files are accessed only when you pick a portrait, a cover or a campaign file to import. You can revoke access in Android settings at any time; everything else keeps working. Internet access is used for statistics, crash reports and for importing a spell from a link, in which case the app downloads the page of the site you point it to."
         ]
       },
       {
-        "h": "4. What we don’t do",
+        "h": "4. Analytics and crash reports",
         "p": [
-          "No analytics, no ads, no selling or sharing data with third parties, no location tracking."
+          "We use Google Firebase: Analytics, Crashlytics and Performance Monitoring. They receive which screens you open and which actions you take (for example, a record was created, a combat started, a campaign was exported), the type of record created, the site a spell was imported from, technical crash and performance reports, device details (model, Android version, language, country) and a random installation ID. The ID is not linked to your name or email.",
+          "The text of your notes, titles, names, links and anything else you type never reaches the statistics: the set of events is fixed and contains no free text. We use the data to find bugs and see which features are useful. Google processes it on our behalf.",
+          "We show no ads, do not sell data or share it with third parties for advertising, and do not track your location. You can stop the collection by denying the app internet access in Android settings, or by uninstalling it."
         ]
       },
       {
@@ -152,7 +154,7 @@ export const en: Dict = {
       {
         "h": "6. Google Play",
         "p": [
-          "The app is distributed through Google Play. Google may collect install and crash information under its own policy. We only see anonymized statistics in the developer console."
+          "The app is distributed through Google Play. Google may collect install and crash information under its own policy. We see Firebase statistics and the developer console only in anonymized form."
         ],
         "link": {
           "t": "Google Privacy Policy →",

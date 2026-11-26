@@ -1,7 +1,7 @@
 // sends the form to the Apps Script endpoint, without an endpoint it falls back to a mail draft
 export function initContact(form: HTMLFormElement): void {
   const endpoint = form.dataset.endpoint ?? "";
-  const to = form.dataset.to ?? "";
+  const to = [...(form.dataset.to ?? "")].reverse().join("");
   const lang = document.documentElement.lang;
   const topics = JSON.parse(form.dataset.topics ?? "{}") as Record<string, string>;
   const placeholders = JSON.parse(form.dataset.ph ?? "{}") as Record<string, string>;

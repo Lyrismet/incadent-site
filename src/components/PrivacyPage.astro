@@ -1,5 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import Mail from "./Mail.astro";
 import { dict, type Lang } from "../i18n";
 
 interface Props {
@@ -28,7 +29,8 @@ const p = dict(lang).privacy;
             <section id={`pv-${i}`}>
               <h2>{s.h}</h2>
               {s.p.map((text) => <p>{text}</p>)}
-              {s.link && (
+              {s.link?.href === "mailto:" && <Mail class="ext" />}
+              {s.link && s.link.href !== "mailto:" && (
                 <a class="ext" href={s.link.href} target={s.link.href.startsWith("http") ? "_blank" : undefined} rel="noopener">{s.link.t}</a>
               )}
             </section>

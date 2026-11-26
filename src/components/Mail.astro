@@ -1,0 +1,13 @@
+---
+import { SUPPORT_EMAIL } from "../config";
+
+interface Props {
+  class?: string;
+}
+
+// the address is reversed and shown as "name [at] host" until a script restores it, so scrapers that read raw html miss it
+const reversed = [...SUPPORT_EMAIL].reverse().join("");
+const shown = SUPPORT_EMAIL.replace("@", " [at] ");
+---
+
+<a class={Astro.props.class} data-mail={reversed} href="#contact" set:text={shown} />
