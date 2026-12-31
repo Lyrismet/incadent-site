@@ -112,8 +112,8 @@ export const en: Dict = {
   "privacy": {
     "eyebrow": "DOCUMENT",
     "title": "Privacy Policy",
-    "date": "Effective November 26, 2026 · Incadent for Android",
-    "summary": "In short: Incadent needs no account and never sends your notes to our servers — we don’t have any. Everything you enter stays on your phone. The only thing that leaves the app is anonymous usage statistics and crash reports (Google Firebase).",
+    "date": "Effective December 31, 2026 · Incadent for Android",
+    "summary": "In short: Incadent needs no account and never sends your notes to our servers — we don’t have any. Everything you enter is kept on your phone and, if Android backup is turned on, in your own Google account. The only things the app sends us are anonymous usage statistics and crash reports (Google Firebase).",
     "sections": [
       {
         "h": "1. Who we are",
@@ -128,33 +128,34 @@ export const en: Dict = {
       {
         "h": "2. What the app stores",
         "p": [
-          "Campaigns, sessions, notes, codex entries, your character sheet and any images you add. You create this data and it is stored only on your device. We have no access to it."
+          "Campaigns, sessions, notes, codex entries, your character sheet and any images you add. You create this data and the app stores it on your device. We have no access to it.",
+          "If Android backup is turned on in your phone settings, the system saves a copy of your records, photos and app settings to your Google account and brings them back when you set up a new phone. You control this copy and we have no access to it. You can turn it off in Android settings."
         ]
       },
       {
         "h": "3. Permissions",
         "p": [
-          "Photos and files are accessed only when you pick a portrait, a cover or a campaign file to import. You can revoke access in Android settings at any time; everything else keeps working. Internet access is used for statistics, crash reports and for importing a spell from a link, in which case the app downloads the page of the site you point it to."
+          "The app does not ask for camera, photo or file permissions. It receives only the picture or file (a portrait, a campaign or character file) that you take or pick yourself in the system window. Internet access is used for statistics, crash reports and for importing a spell from a link, in which case the app downloads the page of the site you point it to."
         ]
       },
       {
         "h": "4. Analytics and crash reports",
         "p": [
-          "We use Google Firebase: Analytics, Crashlytics and Performance Monitoring. They receive which screens you open and which actions you take (for example, a record was created, a combat started, a campaign was exported), the type of record created, the site a spell was imported from, technical crash and performance reports, device details (model, Android version, language, country) and a random installation ID. The ID is not linked to your name or email.",
+          "We use Google Firebase: Analytics, Crashlytics and Performance Monitoring. They receive which screens you open and which actions you take (for example, a record was created, a combat started, a campaign was exported), the type of record created, the site a spell was imported from, technical crash and performance reports, device details (model, Android version, language, country and region derived from the IP address) and a random installation ID. The ID is not linked to your name or email. The app does not use the Android advertising ID.",
           "The text of your notes, titles, names, links and anything else you type never reaches the statistics: the set of events is fixed and contains no free text. We use the data to find bugs and see which features are useful. Google processes it on our behalf.",
-          "We show no ads, do not sell data or share it with third parties for advertising, and do not track your location. You can stop the collection by denying the app internet access in Android settings, or by uninstalling it."
+          "We show no ads, do not sell data or share it with third parties for advertising, and do not ask for access to your location. You can stop the collection by denying the app internet access in Android settings, or by uninstalling it."
         ]
       },
       {
         "h": "5. Export and file sharing",
         "p": [
-          "When you export a campaign, the app creates a file and hands it to the app you choose — a messenger, email or cloud storage. From there it is handled under that service’s rules. Nothing is sent without your action."
+          "When you export a campaign, a session or a character, the app creates a file and hands it to the app you choose — a messenger, email or cloud storage. From there it is handled under that service’s rules. Nothing is sent without your action."
         ]
       },
       {
         "h": "6. Google Play",
         "p": [
-          "The app is distributed through Google Play. Google may collect install and crash information under its own policy. We see Firebase statistics and the developer console only in anonymized form."
+          "The app is distributed through Google Play. Google may collect install and crash information under its own policy. After a combat the app may show the Google Play rating window: your rating and review go to Google Play, not to us directly. We see Firebase statistics and the developer console only in anonymized form."
         ],
         "link": {
           "t": "Google Privacy Policy →",
@@ -170,7 +171,7 @@ export const en: Dict = {
       {
         "h": "8. Deleting your data",
         "p": [
-          "Delete a campaign in the app, clear the app’s data in Android settings, or uninstall Incadent — your notes are erased from the device. They can be restored only from an export file, if you saved one."
+          "Delete a campaign in the app, clear the app’s data in Android settings, or uninstall Incadent — your notes are erased from the device. They can be restored from an export file or an Android backup, if you have one. The backup itself can be deleted in your Google account settings."
         ]
       },
       {
